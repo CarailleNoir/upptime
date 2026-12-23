@@ -4,16 +4,16 @@
     "url": "187.124.42.17",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "bedrock-connect-dns",
-    "status": "down",
-    "uptime": "97.98%",
-    "uptimeDay": "89.41%",
-    "uptimeWeek": "88.57%",
-    "uptimeMonth": "97.37%",
-    "uptimeYear": "97.98%",
+    "status": "up",
+    "uptime": "97.89%",
+    "uptimeDay": "83.79%",
+    "uptimeWeek": "87.77%",
+    "uptimeMonth": "97.18%",
+    "uptimeYear": "97.89%",
     "time": 123,
-    "timeDay": 0,
-    "timeWeek": 130,
-    "timeMonth": 125,
+    "timeDay": 98,
+    "timeWeek": 127,
+    "timeMonth": 124,
     "timeYear": 123,
     "dailyMinutesDown": {
       "2026-10-25": 52,
@@ -22,7 +22,7 @@
       "2026-11-11": 21,
       "2026-12-18": 292,
       "2026-12-19": 707,
-      "2026-12-23": 153
+      "2026-12-23": 233
     }
   }
 ]
